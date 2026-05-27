@@ -1,0 +1,177 @@
+iso3,country_name,port_name,port_code,lat,lon,no_sea_access,scalerank
+AFG,Afghanistan,,,,,true,
+AGO,Angola,Luanda,,-8.783889,13.250883,false,4.00
+ALB,Albania,Durres,,41.307778,19.453004,false,7.00
+ARE,United Arab Emirates,Dubai,,25.267222,55.269317,false,3.00
+ARG,Argentina,Buenos Aires,,-34.599167,-58.369670,false,3.00
+ARM,Armenia,,,,,true,
+ATF,French Southern and Antarctic Lands,,,,,true,
+AUS,Australia,Darwin,,-12.470278,130.854947,false,3.00
+AUT,Austria,,,,,true,
+AZE,Azerbaijan,,,,,true,
+BDI,Burundi,,,,,true,
+BEL,Belgium,Antwerpen,,51.297778,4.293757,false,5.00
+BEN,Benin,Cotonou,,6.346667,2.422320,false,3.00
+BFA,Burkina Faso,,,,,true,
+BGD,Bangladesh,Chittagong,,22.268889,91.825854,false,4.00
+BGR,Bulgaria,Varna,,43.194444,27.888634,false,5.00
+BHS,The Bahamas,Freeport,,26.538411,-78.727664,false,8.00
+BIH,Bosnia and Herzegovina,,,,,true,
+BLR,Belarus,,,,,true,
+BLZ,Belize,Belize City,,17.479722,-88.201943,false,5.00
+BOL,Bolivia,,,,,true,
+BRA,Brazil,Rio de Janeiro,,-22.883056,-43.191814,false,3.00
+BRN,Brunei,,,,,true,
+BTN,Bhutan,,,,,true,
+BWA,Botswana,,,,,true,
+CAF,Central African Republic,,,,,true,
+CAN,Canada,Liverpool,,44.043333,-64.703710,false,3.00
+CHE,Switzerland,,,,,true,
+CHL,Chile,Punta Arenas,,-53.168333,-70.904770,false,4.00
+CHN,China,Guangzhou,,23.094167,113.409364,false,3.00
+CIV,Ivory Coast,Abidjan,,5.283333,-4.021260,false,3.00
+CMR,Cameroon,Douala,,4.055000,9.685630,false,5.00
+COD,Democratic Republic of the Congo,,,,,true,
+COG,Republic of the Congo,Pointe Noire,,-4.784444,11.826914,false,5.00
+COL,Colombia,Barranquilla,,10.967222,-74.756184,false,5.00
+CRI,Costa Rica,Puntarenas,,9.981667,-84.804240,false,4.00
+CUB,Cuba,Mariel,,23.006389,-82.756007,false,5.00
+CYN,Northern Cyprus,Famagusta,,35.127778,33.940047,false,8.00
+CYP,Cyprus,Larnaca,,34.924167,33.639340,false,5.00
+CZE,Czechia,,,,,true,
+DEU,Germany,Bremerhaven,,53.563611,8.553004,false,3.00
+DJI,Djibouti,,,,,true,
+DNK,Denmark,Tuborg,,55.726111,12.584040,false,3.00
+DOM,Dominican Republic,Santo Domingo,,18.475278,-69.875854,false,4.00
+DZA,Algeria,Oran,,35.712500,-0.636690,false,6.00
+ECU,Ecuador,Guayaquil,,-2.284167,-79.902473,false,3.00
+EGY,Egypt,Alexandria,,31.334923,30.167657,false,7.00
+ERI,Eritrea,Massawa,,15.610000,39.460000,false,7.00
+ESP,Spain,Barcelona,,41.354722,2.168787,false,3.00
+EST,Estonia,Tallinn,,59.460000,24.690754,false,4.00
+ETH,Ethiopia,,,,,true,
+FIN,Finland,Helsinki,,60.160000,24.960000,false,4.00
+FJI,Fiji,Suva,,-18.132500,178.421084,false,4.00
+FLK,Falkland Islands,Fox Bay,,-51.955556,-60.070730,false,5.00
+FRA,France,Le Havre,,49.466944,0.173734,false,3.00
+GAB,Gabon,Libreville,,0.400833,9.433687,false,5.00
+GBR,United Kingdom,London,,51.502778,-0.067197,false,3.00
+GEO,Georgia,Batumi,,41.648889,41.650530,false,6.00
+GHA,Ghana,Takoradi,,4.884167,-1.738457,false,5.00
+GIN,Guinea,,,,,true,
+GMB,Gambia,Banjul,,13.444444,-16.570377,false,5.00
+GNB,Guinea-Bissau,Bissau,,11.858333,-15.572674,false,4.00
+GNQ,Equatorial Guinea,Bata,,1.824167,9.738104,false,5.00
+GRC,Greece,Gythion,,36.760000,22.567550,false,3.00
+GRL,Greenland,,,,,true,
+GTM,Guatemala,,,,,true,
+GUY,Guyana,New Amsterdam,,6.237778,-57.521790,false,7.00
+HND,Honduras,Puerto Cortes,,15.833333,-87.940224,false,5.00
+HRV,Croatia,Dubrovnik,,42.660000,18.076384,false,3.00
+HTI,Haiti,Port-au-Prince,,18.565833,-72.339694,false,4.00
+HUN,Hungary,,,,,true,
+IDN,Indonesia,Surabaya,,-7.206389,112.723911,false,4.00
+IND,India,Bhavnagar,,21.770000,72.206007,false,5.00
+IRL,Ireland,Dublin,,53.344444,-6.206007,false,4.00
+IRN,Iran,Bandar Abbas,,27.140833,56.204240,false,5.00
+IRQ,Iraq,,,,,true,
+ISL,Iceland,Reykjavik,,64.148333,-21.837927,false,5.00
+ISR,Israel,Haifa,,32.822500,35.018257,false,4.00
+ITA,Italy,Civitavecchia,,42.098889,11.775677,false,3.00
+JAM,Jamaica,Montego Bay,,18.467500,-77.935453,false,3.00
+JOR,Jordan,Elat,,29.550000,34.950000,false,7.00
+JPN,Japan,Osaka,,34.635833,135.433863,false,3.00
+KAZ,Kazakhstan,,,,,true,
+KEN,Kenya,Mombasa,,-4.053056,39.622144,false,4.00
+KGZ,Kyrgyzstan,,,,,true,
+KHM,Cambodia,Phnom Penh,,11.583056,104.920907,false,4.00
+KOR,South Korea,Gunsan,,35.959722,126.588104,false,7.00
+KOS,Kosovo,,,,,true,
+KWT,Kuwait,Al Kuwayt,,29.380000,47.960000,false,7.00
+LAO,Laos,,,,,true,
+LBN,Lebanon,Beirut,,33.905000,35.519494,false,4.00
+LBR,Liberia,Monrovia,,6.345556,-10.793757,false,5.00
+LBY,Libya,,,,,true,
+LKA,Sri Lanka,Colombo,,6.951389,79.850177,false,5.00
+LSO,Lesotho,,,,,true,
+LTU,Lithuania,,,,,true,
+LUX,Luxembourg,,,,,true,
+LVA,Latvia,Riga,,57.007778,24.088104,false,3.00
+MAR,Morocco,Casablanca,,33.608889,-7.600177,false,5.00
+MDA,Moldova,,,,,true,
+MDG,Madagascar,Antalaha,,-14.900000,50.276207,false,7.00
+MEX,Mexico,Cabo San Lucas,,22.883889,-109.900707,false,3.00
+MKD,North Macedonia,,,,,true,
+MLI,Mali,,,,,true,
+MMR,Myanmar,Yangon,,16.765833,96.168787,false,4.00
+MNE,Montenegro,,,,,true,
+MNG,Mongolia,,,,,true,
+MOZ,Mozambique,Maputo,,-25.972778,32.557067,false,5.00
+MRT,Mauritania,Nouakchott,,18.035278,-16.021437,false,5.00
+MWI,Malawi,,,,,true,
+MYS,Malaysia,Singapore,,1.292778,103.722144,false,4.00
+NAM,Namibia,Luderitz,,-26.637778,15.153710,false,6.00
+NCL,New Caledonia,,,,,true,
+NER,Niger,,,,,true,
+NGA,Nigeria,Port Harcourt,,4.769167,7.003180,false,5.00
+NIC,Nicaragua,Corinto,,12.481944,-87.169140,false,5.00
+NLD,Netherlands,Amsterdam,,52.413056,4.824087,false,3.00
+NOR,Norway,Oslo,,59.897222,10.734570,false,3.00
+NPL,Nepal,,,,,true,
+NZL,New Zealand,Auckland,,-36.836389,174.769494,false,3.00
+OMN,Oman,Muscat,,23.606667,58.409011,false,5.00
+PAK,Pakistan,Karachi,,24.835000,66.973734,false,3.00
+PAN,Panama,La Palma,,8.413611,-78.151060,false,7.00
+PER,Peru,Talara,,-4.573056,-81.274617,false,6.00
+PHL,Philippines,Cebu,,10.306389,123.922674,false,5.00
+PNG,Papua New Guinea,Port Moresby,,-9.467222,147.151060,false,5.00
+POL,Poland,Szczecin,,53.430556,14.585807,false,4.00
+PRI,Puerto Rico,San Juan,,18.436111,-66.091284,false,3.00
+PRK,North Korea,,,,,true,
+PRT,Portugal,Porto,,41.141111,-8.618610,false,5.00
+PRY,Paraguay,,,,,true,
+PSX,Palestine,,,,,true,
+QAT,Qatar,Doha,,25.298056,51.555654,false,5.00
+ROU,Romania,Tulcea,,45.191111,28.816843,false,7.00
+RUS,Russia,Sankt-Peterburg,,59.930000,30.300000,false,4.00
+RWA,Rwanda,,,,,true,
+SAH,Western Sahara,,,,,true,
+SAU,Saudi Arabia,Jeddah,,21.458611,39.159011,false,4.00
+SDN,Sudan,,,,,true,
+SDS,South Sudan,,,,,true,
+SEN,Senegal,Dakar,,14.682222,-17.425147,false,4.00
+SLB,Solomon Islands,,,,,true,
+SLE,Sierra Leone,,,,,true,
+SLV,El Salvador,,,,,true,
+SOL,Somaliland,Berbera,,10.440833,45.000000,false,6.00
+SOM,Somalia,Mogadishu,,2.028889,45.340931,false,5.00
+SRB,Republic of Serbia,,,,,true,
+SUR,Suriname,Paramaribo,,5.820000,-55.138987,false,5.00
+SVK,Slovakia,,,,,true,
+SVN,Slovenia,,,,,true,
+SWE,Sweden,Stockholm,,59.335000,18.109364,false,4.00
+SWZ,eSwatini,,,,,true,
+SYR,Syria,,,,,true,
+TCD,Chad,,,,,true,
+TGO,Togo,Lome,,6.139167,1.284923,false,5.00
+THA,Thailand,Bangkok,,13.606944,100.569140,false,4.00
+TJK,Tajikistan,,,,,true,
+TKM,Turkmenistan,,,,,true,
+TLS,East Timor,,,,,true,
+TTO,Trinidad and Tobago,Point Lisas,,10.388333,-61.489517,false,8.00
+TUN,Tunisia,,,,,true,
+TUR,Turkey,Canakkale,,40.264722,26.521967,false,4.00
+TWN,Taiwan,Taipei,,25.151944,121.374617,false,3.00
+TZA,United Republic of Tanzania,Dar es Salaam,,-6.834444,39.293404,false,3.00
+UGA,Uganda,,,,,true,
+UKR,Ukraine,Kherson,,46.618611,32.607420,false,6.00
+URY,Uruguay,,,,,true,
+USA,United States of America,Baltimore,,39.232500,-76.555654,false,3.00
+UZB,Uzbekistan,,,,,true,
+VEN,Venezuela,Puerto Cabello,,10.477222,-67.993051,false,6.00
+VNM,Vietnam,Ho Chi Minh City,,10.793889,106.721790,false,4.00
+VUT,Vanuatu,,,,,true,
+YEM,Yemen,Aden,,12.795556,44.989694,false,4.00
+ZAF,South Africa,Cape Town,,-33.909167,18.435277,false,3.00
+ZMB,Zambia,,,,,true,
+ZWE,Zimbabwe,,,,,true,

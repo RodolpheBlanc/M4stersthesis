@@ -1,0 +1,7 @@
+chokepoint_code,metric,source_name,source_url,extraction_hint,confidence
+SUEZ,traffic_passages,Suez Canal Authority Navigation Reports,https://www.suezcanal.gov.eg/English/Downloads/pages/default.aspx?folder=Navigation+Reports%2FAnnual+Reports%E2%80%8B%E2%80%8B%E2%80%8B,Use yearly vessel transits from official SCA annual reports.,high
+BAB_EL_MANDEB,traffic_passages,IMF PortWatch,https://portwatch.imf.org/,Aggregate daily/weekly transit calls to yearly values.,medium
+GIBRALTAR,incidents_count,IMB Piracy & Armed Robbery Reports,https://www.icc-ccs.org/reports,Map incident locations around Strait of Gibraltar by year.,medium
+TURKISH_STRAITS,incidents_count,IMO GISIS + IMB cross-check,https://gisis.imo.org/,"Filter incidents in Bosphorus + Dardanelles area, then yearly aggregate.",medium
+CAPE_GOOD_HOPE,incidents_count,IMB regional incidents + South Africa maritime safety reports,https://www.icc-ccs.org/reports,Use incidents near Cape route / South African southern approach.,low
+TAIWAN_STRAIT,incidents_count,ReCAAP + public maritime security reports,https://www.recaap.org/,Map incidents to Taiwan Strait corridor by year.,medium

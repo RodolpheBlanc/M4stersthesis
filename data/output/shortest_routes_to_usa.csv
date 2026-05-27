@@ -1,0 +1,177 @@
+iso3,country_name,origin_port_name,origin_port_code,origin_lat,origin_lon,us_port_name,us_port_code,us_lat,us_lon,distance_km,status
+AFG,Afghanistan,,,,,,,,,,no_sea_access_or_no_port
+AGO,Angola,Luanda,,-8.783889,13.250883,New York,USNYC,40.684000,-74.006200,10801.71,ok
+ALB,Albania,Durres,,41.307778,19.453004,New York,USNYC,40.684000,-74.006200,8394.53,ok
+ARE,United Arab Emirates,Dubai,,25.267222,55.269317,New York,USNYC,40.684000,-74.006200,14973.05,ok
+ARG,Argentina,Buenos Aires,,-34.599167,-58.369670,Miami,USMIA,25.778100,-80.179400,10605.63,ok
+ARM,Armenia,,,,,,,,,,no_sea_access_or_no_port
+ATF,French Southern and Antarctic Lands,,,,,,,,,,no_sea_access_or_no_port
+AUS,Australia,Darwin,,-12.470278,130.854947,Honolulu,USHNL,21.306900,-157.858300,9532.18,ok
+AUT,Austria,,,,,,,,,,no_sea_access_or_no_port
+AZE,Azerbaijan,,,,,,,,,,no_sea_access_or_no_port
+BDI,Burundi,,,,,,,,,,no_sea_access_or_no_port
+BEL,Belgium,Antwerpen,,51.297778,4.293757,New York,USNYC,40.684000,-74.006200,6125.89,ok
+BEN,Benin,Cotonou,,6.346667,2.422320,New York,USNYC,40.684000,-74.006200,9308.52,ok
+BFA,Burkina Faso,,,,,,,,,,no_sea_access_or_no_port
+BGD,Bangladesh,Chittagong,,22.268889,91.825854,Honolulu,USHNL,21.306900,-157.858300,13886.29,ok
+BGR,Bulgaria,Varna,,43.194444,27.888634,New York,USNYC,40.684000,-74.006200,9546.34,ok
+BHS,The Bahamas,Freeport,,26.538411,-78.727664,Miami,USMIA,25.778100,-80.179400,199.46,ok
+BIH,Bosnia and Herzegovina,,,,,,,,,,no_sea_access_or_no_port
+BLR,Belarus,,,,,,,,,,no_sea_access_or_no_port
+BLZ,Belize,Belize City,,17.479722,-88.201943,Miami,USMIA,25.778100,-80.179400,1422.03,ok
+BOL,Bolivia,,,,,,,,,,no_sea_access_or_no_port
+BRA,Brazil,Rio de Janeiro,,-22.883056,-43.191814,Miami,USMIA,25.778100,-80.179400,8575.08,ok
+BRN,Brunei,,,,,,,,,,no_sea_access_or_no_port
+BTN,Bhutan,,,,,,,,,,no_sea_access_or_no_port
+BWA,Botswana,,,,,,,,,,no_sea_access_or_no_port
+CAF,Central African Republic,,,,,,,,,,no_sea_access_or_no_port
+CAN,Canada,Liverpool,,44.043333,-64.703710,New York,USNYC,40.684000,-74.006200,928.72,ok
+CHE,Switzerland,,,,,,,,,,no_sea_access_or_no_port
+CHL,Chile,Punta Arenas,,-53.168333,-70.904770,Miami,USMIA,25.778100,-80.179400,9852.90,ok
+CHN,China,Guangzhou,,23.094167,113.409364,Honolulu,USHNL,21.306900,-157.858300,9313.93,ok
+CIV,Ivory Coast,Abidjan,,5.283333,-4.021260,New York,USNYC,40.684000,-74.006200,8555.03,ok
+CMR,Cameroon,Douala,,4.055000,9.685630,New York,USNYC,40.684000,-74.006200,10051.37,ok
+COD,Democratic Republic of the Congo,,,,,,,,,,no_sea_access_or_no_port
+COG,Republic of the Congo,Pointe Noire,,-4.784444,11.826914,New York,USNYC,40.684000,-74.006200,10633.62,ok
+COL,Colombia,Barranquilla,,10.967222,-74.756184,Miami,USMIA,25.778100,-80.179400,2941.08,ok
+CRI,Costa Rica,Puntarenas,,9.981667,-84.804240,Miami,USMIA,25.778100,-80.179400,3333.40,ok
+CUB,Cuba,Mariel,,23.006389,-82.756007,Miami,USMIA,25.778100,-80.179400,522.89,ok
+CYN,Northern Cyprus,Famagusta,,35.127778,33.940047,New York,USNYC,40.684000,-74.006200,9607.90,ok
+CYP,Cyprus,Larnaca,,34.924167,33.639340,New York,USNYC,40.684000,-74.006200,9514.87,ok
+CZE,Czechia,,,,,,,,,,no_sea_access_or_no_port
+DEU,Germany,Bremerhaven,,53.563611,8.553004,New York,USNYC,40.684000,-74.006200,6398.33,ok
+DJI,Djibouti,,,,,,,,,,no_sea_access_or_no_port
+DNK,Denmark,Tuborg,,55.726111,12.584040,New York,USNYC,40.684000,-74.006200,6550.57,ok
+DOM,Dominican Republic,Santo Domingo,,18.475278,-69.875854,Miami,USMIA,25.778100,-80.179400,1823.32,ok
+DZA,Algeria,Oran,,35.712500,-0.636690,New York,USNYC,40.684000,-74.006200,6408.64,ok
+ECU,Ecuador,Guayaquil,,-2.284167,-79.902473,Miami,USMIA,25.778100,-80.179400,3961.68,ok
+EGY,Egypt,Alexandria,,31.334923,30.167657,New York,USNYC,40.684000,-74.006200,9315.24,ok
+ERI,Eritrea,Massawa,,15.610000,39.460000,New York,USNYC,40.684000,-74.006200,11427.37,ok
+ESP,Spain,Barcelona,,41.354722,2.168787,New York,USNYC,40.684000,-74.006200,6920.46,ok
+EST,Estonia,Tallinn,,59.460000,24.690754,New York,USNYC,40.684000,-74.006200,7560.98,ok
+ETH,Ethiopia,,,,,,,,,,no_sea_access_or_no_port
+FIN,Finland,Helsinki,,60.160000,24.960000,New York,USNYC,40.684000,-74.006200,7565.81,ok
+FJI,Fiji,Suva,,-18.132500,178.421084,Honolulu,USHNL,21.306900,-157.858300,5347.99,ok
+FLK,Falkland Islands,Fox Bay,,-51.955556,-60.070730,Miami,USMIA,25.778100,-80.179400,10910.99,ok
+FRA,France,Le Havre,,49.466944,0.173734,New York,USNYC,40.684000,-74.006200,5808.77,ok
+GAB,Gabon,Libreville,,0.400833,9.433687,New York,USNYC,40.684000,-74.006200,10120.57,ok
+GBR,United Kingdom,London,,51.502778,-0.067197,New York,USNYC,40.684000,-74.006200,6070.79,ok
+GEO,Georgia,Batumi,,41.648889,41.650530,New York,USNYC,40.684000,-74.006200,10326.14,ok
+GHA,Ghana,Takoradi,,4.884167,-1.738457,New York,USNYC,40.684000,-74.006200,8868.02,ok
+GIN,Guinea,,,,,,,,,,no_sea_access_or_no_port
+GMB,Gambia,Banjul,,13.444444,-16.570377,New York,USNYC,40.684000,-74.006200,6760.12,ok
+GNB,Guinea-Bissau,Bissau,,11.858333,-15.572674,New York,USNYC,40.684000,-74.006200,6920.50,ok
+GNQ,Equatorial Guinea,Bata,,1.824167,9.738104,New York,USNYC,40.684000,-74.006200,10199.41,ok
+GRC,Greece,Gythion,,36.760000,22.567550,New York,USNYC,40.684000,-74.006200,8473.23,ok
+GRL,Greenland,,,,,,,,,,no_sea_access_or_no_port
+GTM,Guatemala,,,,,,,,,,no_sea_access_or_no_port
+GUY,Guyana,New Amsterdam,,6.237778,-57.521790,Miami,USMIA,25.778100,-80.179400,3372.97,ok
+HND,Honduras,Puerto Cortes,,15.833333,-87.940224,Miami,USMIA,25.778100,-80.179400,1528.41,ok
+HRV,Croatia,Dubrovnik,,42.660000,18.076384,New York,USNYC,40.684000,-74.006200,8554.61,ok
+HTI,Haiti,Port-au-Prince,,18.565833,-72.339694,Miami,USMIA,25.778100,-80.179400,1206.40,ok
+HUN,Hungary,,,,,,,,,,no_sea_access_or_no_port
+IDN,Indonesia,Surabaya,,-7.206389,112.723911,Honolulu,USHNL,21.306900,-157.858300,10841.79,ok
+IND,India,Bhavnagar,,21.770000,72.206007,New York,USNYC,40.684000,-74.006200,15362.56,ok
+IRL,Ireland,Dublin,,53.344444,-6.206007,New York,USNYC,40.684000,-74.006200,5507.74,ok
+IRN,Iran,Bandar Abbas,,27.140833,56.204240,New York,USNYC,40.684000,-74.006200,14847.75,ok
+IRQ,Iraq,,,,,,,,,,no_sea_access_or_no_port
+ISL,Iceland,Reykjavik,,64.148333,-21.837927,New York,USNYC,40.684000,-74.006200,4663.81,ok
+ISR,Israel,Haifa,,32.822500,35.018257,New York,USNYC,40.684000,-74.006200,9646.75,ok
+ITA,Italy,Civitavecchia,,42.098889,11.775677,New York,USNYC,40.684000,-74.006200,7577.15,ok
+JAM,Jamaica,Montego Bay,,18.467500,-77.935453,Miami,USMIA,25.778100,-80.179400,1517.04,ok
+JOR,Jordan,Elat,,29.550000,34.950000,New York,USNYC,40.684000,-74.006200,10307.94,ok
+JPN,Japan,Osaka,,34.635833,135.433863,Honolulu,USHNL,21.306900,-157.858300,7098.76,ok
+KAZ,Kazakhstan,,,,,,,,,,no_sea_access_or_no_port
+KEN,Kenya,Mombasa,,-4.053056,39.622144,New York,USNYC,40.684000,-74.006200,15235.76,ok
+KGZ,Kyrgyzstan,,,,,,,,,,no_sea_access_or_no_port
+KHM,Cambodia,Phnom Penh,,11.583056,104.920907,Honolulu,USHNL,21.306900,-157.858300,11259.24,ok
+KOR,South Korea,Gunsan,,35.959722,126.588104,Honolulu,USHNL,21.306900,-157.858300,8156.14,ok
+KOS,Kosovo,,,,,,,,,,no_sea_access_or_no_port
+KWT,Kuwait,Al Kuwayt,,29.380000,47.960000,New York,USNYC,40.684000,-74.006200,15768.53,ok
+LAO,Laos,,,,,,,,,,no_sea_access_or_no_port
+LBN,Lebanon,Beirut,,33.905000,35.519494,New York,USNYC,40.684000,-74.006200,9667.02,ok
+LBR,Liberia,Monrovia,,6.345556,-10.793757,New York,USNYC,40.684000,-74.006200,7700.40,ok
+LBY,Libya,,,,,,,,,,no_sea_access_or_no_port
+LKA,Sri Lanka,Colombo,,6.951389,79.850177,Honolulu,USHNL,21.306900,-157.858300,14051.42,ok
+LSO,Lesotho,,,,,,,,,,no_sea_access_or_no_port
+LTU,Lithuania,,,,,,,,,,no_sea_access_or_no_port
+LUX,Luxembourg,,,,,,,,,,no_sea_access_or_no_port
+LVA,Latvia,Riga,,57.007778,24.088104,New York,USNYC,40.684000,-74.006200,7423.78,ok
+MAR,Morocco,Casablanca,,33.608889,-7.600177,New York,USNYC,40.684000,-74.006200,5946.37,ok
+MDA,Moldova,,,,,,,,,,no_sea_access_or_no_port
+MDG,Madagascar,Antalaha,,-14.900000,50.276207,New York,USNYC,40.684000,-74.006200,16034.95,ok
+MEX,Mexico,Cabo San Lucas,,22.883889,-109.900707,Long Beach,USLGB,33.754200,-118.216700,1599.35,ok
+MKD,North Macedonia,,,,,,,,,,no_sea_access_or_no_port
+MLI,Mali,,,,,,,,,,no_sea_access_or_no_port
+MMR,Myanmar,Yangon,,16.765833,96.168787,Honolulu,USHNL,21.306900,-157.858300,13145.76,ok
+MNE,Montenegro,,,,,,,,,,no_sea_access_or_no_port
+MNG,Mongolia,,,,,,,,,,no_sea_access_or_no_port
+MOZ,Mozambique,Maputo,,-25.972778,32.557067,Miami,USMIA,25.778100,-80.179400,14537.41,ok
+MRT,Mauritania,Nouakchott,,18.035278,-16.021437,New York,USNYC,40.684000,-74.006200,6313.03,ok
+MWI,Malawi,,,,,,,,,,no_sea_access_or_no_port
+MYS,Malaysia,Singapore,,1.292778,103.722144,Honolulu,USHNL,21.306900,-157.858300,11088.02,ok
+NAM,Namibia,Luderitz,,-26.637778,15.153710,Miami,USMIA,25.778100,-80.179400,12228.84,ok
+NCL,New Caledonia,,,,,,,,,,no_sea_access_or_no_port
+NER,Niger,,,,,,,,,,no_sea_access_or_no_port
+NGA,Nigeria,Port Harcourt,,4.769167,7.003180,New York,USNYC,40.684000,-74.006200,9810.67,ok
+NIC,Nicaragua,Corinto,,12.481944,-87.169140,Miami,USMIA,25.778100,-80.179400,3780.49,ok
+NLD,Netherlands,Amsterdam,,52.413056,4.824087,New York,USNYC,40.684000,-74.006200,6214.78,ok
+NOR,Norway,Oslo,,59.897222,10.734570,New York,USNYC,40.684000,-74.006200,6408.67,ok
+NPL,Nepal,,,,,,,,,,no_sea_access_or_no_port
+NZL,New Zealand,Auckland,,-36.836389,174.769494,Honolulu,USHNL,21.306900,-157.858300,7317.72,ok
+OMN,Oman,Muscat,,23.606667,58.409011,New York,USNYC,40.684000,-74.006200,14454.72,ok
+PAK,Pakistan,Karachi,,24.835000,66.973734,New York,USNYC,40.684000,-74.006200,14835.08,ok
+PAN,Panama,La Palma,,8.413611,-78.151060,Miami,USMIA,25.778100,-80.179400,2774.14,ok
+PER,Peru,Talara,,-4.573056,-81.274617,Miami,USMIA,25.778100,-80.179400,4135.28,ok
+PHL,Philippines,Cebu,,10.306389,123.922674,Honolulu,USHNL,21.306900,-157.858300,8672.17,ok
+PNG,Papua New Guinea,Port Moresby,,-9.467222,147.151060,Honolulu,USHNL,21.306900,-157.858300,7626.44,ok
+POL,Poland,Szczecin,,53.430556,14.585807,New York,USNYC,40.684000,-74.006200,6851.32,ok
+PRI,Puerto Rico,San Juan,,18.436111,-66.091284,Miami,USMIA,25.778100,-80.179400,1766.12,ok
+PRK,North Korea,,,,,,,,,,no_sea_access_or_no_port
+PRT,Portugal,Porto,,41.141111,-8.618610,New York,USNYC,40.684000,-74.006200,5699.66,ok
+PRY,Paraguay,,,,,,,,,,no_sea_access_or_no_port
+PSX,Palestine,,,,,,,,,,no_sea_access_or_no_port
+QAT,Qatar,Doha,,25.298056,51.555654,New York,USNYC,40.684000,-74.006200,15302.53,ok
+ROU,Romania,Tulcea,,45.191111,28.816843,New York,USNYC,40.684000,-74.006200,9726.43,ok
+RUS,Russia,Sankt-Peterburg,,59.930000,30.300000,New York,USNYC,40.684000,-74.006200,7846.95,ok
+RWA,Rwanda,,,,,,,,,,no_sea_access_or_no_port
+SAH,Western Sahara,,,,,,,,,,no_sea_access_or_no_port
+SAU,Saudi Arabia,Jeddah,,21.458611,39.159011,New York,USNYC,40.684000,-74.006200,10812.59,ok
+SDN,Sudan,,,,,,,,,,no_sea_access_or_no_port
+SDS,South Sudan,,,,,,,,,,no_sea_access_or_no_port
+SEN,Senegal,Dakar,,14.682222,-17.425147,New York,USNYC,40.684000,-74.006200,6555.11,ok
+SLB,Solomon Islands,,,,,,,,,,no_sea_access_or_no_port
+SLE,Sierra Leone,,,,,,,,,,no_sea_access_or_no_port
+SLV,El Salvador,,,,,,,,,,no_sea_access_or_no_port
+SOL,Somaliland,Berbera,,10.440833,45.000000,New York,USNYC,40.684000,-74.006200,12235.74,ok
+SOM,Somalia,Mogadishu,,2.028889,45.340931,New York,USNYC,40.684000,-74.006200,14320.85,ok
+SRB,Republic of Serbia,,,,,,,,,,no_sea_access_or_no_port
+SUR,Suriname,Paramaribo,,5.820000,-55.138987,Miami,USMIA,25.778100,-80.179400,3627.04,ok
+SVK,Slovakia,,,,,,,,,,no_sea_access_or_no_port
+SVN,Slovenia,,,,,,,,,,no_sea_access_or_no_port
+SWE,Sweden,Stockholm,,59.335000,18.109364,New York,USNYC,40.684000,-74.006200,7365.74,ok
+SWZ,eSwatini,,,,,,,,,,no_sea_access_or_no_port
+SYR,Syria,,,,,,,,,,no_sea_access_or_no_port
+TCD,Chad,,,,,,,,,,no_sea_access_or_no_port
+TGO,Togo,Lome,,6.139167,1.284923,New York,USNYC,40.684000,-74.006200,9188.97,ok
+THA,Thailand,Bangkok,,13.606944,100.569140,Honolulu,USHNL,21.306900,-157.858300,11520.02,ok
+TJK,Tajikistan,,,,,,,,,,no_sea_access_or_no_port
+TKM,Turkmenistan,,,,,,,,,,no_sea_access_or_no_port
+TLS,East Timor,,,,,,,,,,no_sea_access_or_no_port
+TTO,Trinidad and Tobago,Point Lisas,,10.388333,-61.489517,Miami,USMIA,25.778100,-80.179400,2782.21,ok
+TUN,Tunisia,,,,,,,,,,no_sea_access_or_no_port
+TUR,Turkey,Canakkale,,40.264722,26.521967,New York,USNYC,40.684000,-74.006200,9065.23,ok
+TWN,Taiwan,Taipei,,25.151944,121.374617,Honolulu,USHNL,21.306900,-157.858300,8310.81,ok
+TZA,United Republic of Tanzania,Dar es Salaam,,-6.834444,39.293404,New York,USNYC,40.684000,-74.006200,15513.07,ok
+UGA,Uganda,,,,,,,,,,no_sea_access_or_no_port
+UKR,Ukraine,Kherson,,46.618611,32.607420,New York,USNYC,40.684000,-74.006200,10001.12,ok
+URY,Uruguay,,,,,,,,,,no_sea_access_or_no_port
+USA,United States of America,Baltimore,,39.232500,-76.555654,Norfolk,USORF,36.850800,-76.285900,319.15,ok
+UZB,Uzbekistan,,,,,,,,,,no_sea_access_or_no_port
+VEN,Venezuela,Puerto Cabello,,10.477222,-67.993051,Miami,USMIA,25.778100,-80.179400,2652.67,ok
+VNM,Vietnam,Ho Chi Minh City,,10.793889,106.721790,Honolulu,USHNL,21.306900,-157.858300,10537.05,ok
+VUT,Vanuatu,,,,,,,,,,no_sea_access_or_no_port
+YEM,Yemen,Aden,,12.795556,44.989694,New York,USNYC,40.684000,-74.006200,12065.87,ok
+ZAF,South Africa,Cape Town,,-33.909167,18.435277,Miami,USMIA,25.778100,-80.179400,12614.46,ok
+ZMB,Zambia,,,,,,,,,,no_sea_access_or_no_port
+ZWE,Zimbabwe,,,,,,,,,,no_sea_access_or_no_port

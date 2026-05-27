@@ -1,0 +1,10 @@
+strategic_point_code,strategic_point_name,crossings_count
+PANAMA,Panama Canal,7
+SUEZ,Suez Canal,16
+GIBRALTAR,Strait of Gibraltar,32
+MALACCA,Strait of Malacca,4
+BAB_EL_MANDEB,Bab el-Mandeb,13
+HORMUZ,Strait of Hormuz,4
+TURKISH_STRAITS,Turkish Straits,5
+CAPE_GOOD_HOPE,Cape of Good Hope,2
+TAIWAN_STRAIT,Taiwan Strait,2

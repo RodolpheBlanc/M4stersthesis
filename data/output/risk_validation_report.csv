@@ -1,0 +1,7 @@
+check,value
+scored_chokepoints_count,9
+observed_scored_chokepoint_order,MALACCA>HORMUZ>BAB_EL_MANDEB>SUEZ>TAIWAN_STRAIT>PANAMA>GIBRALTAR>CAPE_GOOD_HOPE>TURKISH_STRAITS
+reference_order_from_pdf,HORMUZ>MALACCA>BAB_EL_MANDEB>SUEZ>PANAMA
+countries_with_nonzero_risk,45
+max_country_risk_iso3,ARE
+max_country_risk_score,207.585379

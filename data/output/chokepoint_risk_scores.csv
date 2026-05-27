@@ -1,0 +1,10 @@
+chokepoint_code,traffic_passages_avg_annual,traffic_years_count,traffic_share_percent,avg_annual_disruptions,risk_index,has_ais_data,has_incident_data,ais_sources,incident_sources
+BAB_EL_MANDEB,15736.400000,5,4.693997,10.000000,46.939974,true,true,portwatch_daily_chokepoints_data_auto,lex_localis_2025_table1
+CAPE_GOOD_HOPE,17800.000000,1,5.309547,0.000000,0.000000,true,true,geoconfluences_2024,manual_entry
+GIBRALTAR,53500.000000,1,15.958470,0.111111,1.773163,true,true,geoconfluences_2024,imb_annual_report_auto;manual_entry
+HORMUZ,20000.000000,1,5.965783,21.555556,128.595768,true,true,geoconfluences_2024,lex_localis_2025_table1
+MALACCA,80350.000000,1,23.967533,8.000000,191.740267,true,true,geoconfluences_2024,lex_localis_2025_table1
+PANAMA,14000.000000,1,4.176048,4.222222,17.632203,true,true,geoconfluences_2024,lex_localis_2025_table1
+SUEZ,19858.777778,9,5.923658,5.111111,30.276474,true,true,suez_canal_authority_annual_report_auto,lex_localis_2025_table1
+TAIWAN_STRAIT,78000.000000,1,23.266554,1.000000,23.266554,true,true,geoconfluences_2024,manual_entry;portwatch_disruptions_auto
+TURKISH_STRAITS,36000.000000,1,10.738409,0.000000,0.000000,true,true,geoconfluences_2024,manual_entry

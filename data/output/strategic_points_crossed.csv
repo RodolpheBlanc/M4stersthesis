@@ -1,0 +1,86 @@
+iso3,country_name,origin_port_name,us_port_name,strategic_point_code,strategic_point_name,crossed,distance_km,chokepoint_risk_index,has_risk_data
+ALB,Albania,Durres,New York,GIBRALTAR,Strait of Gibraltar,true,8394.53,1.773163,true
+ARE,United Arab Emirates,Dubai,New York,SUEZ,Suez Canal,true,14973.05,30.276474,true
+ARE,United Arab Emirates,Dubai,New York,GIBRALTAR,Strait of Gibraltar,true,14973.05,1.773163,true
+ARE,United Arab Emirates,Dubai,New York,BAB_EL_MANDEB,Bab el-Mandeb,true,14973.05,46.939974,true
+ARE,United Arab Emirates,Dubai,New York,HORMUZ,Strait of Hormuz,true,14973.05,128.595768,true
+BGD,Bangladesh,Chittagong,Honolulu,MALACCA,Strait of Malacca,true,13886.29,191.740267,true
+BGR,Bulgaria,Varna,New York,GIBRALTAR,Strait of Gibraltar,true,9546.34,1.773163,true
+BGR,Bulgaria,Varna,New York,TURKISH_STRAITS,Turkish Straits,true,9546.34,0.000000,true
+CHL,Chile,Punta Arenas,Miami,PANAMA,Panama Canal,true,9852.90,17.632203,true
+CHN,China,Guangzhou,Honolulu,TAIWAN_STRAIT,Taiwan Strait,true,9313.93,23.266554,true
+CRI,Costa Rica,Puntarenas,Miami,PANAMA,Panama Canal,true,3333.40,17.632203,true
+CYN,Northern Cyprus,Famagusta,New York,GIBRALTAR,Strait of Gibraltar,true,9607.90,1.773163,true
+CYP,Cyprus,Larnaca,New York,GIBRALTAR,Strait of Gibraltar,true,9514.87,1.773163,true
+DZA,Algeria,Oran,New York,GIBRALTAR,Strait of Gibraltar,true,6408.64,1.773163,true
+ECU,Ecuador,Guayaquil,Miami,PANAMA,Panama Canal,true,3961.68,17.632203,true
+EGY,Egypt,Alexandria,New York,GIBRALTAR,Strait of Gibraltar,true,9315.24,1.773163,true
+ERI,Eritrea,Massawa,New York,SUEZ,Suez Canal,true,11427.37,30.276474,true
+ERI,Eritrea,Massawa,New York,GIBRALTAR,Strait of Gibraltar,true,11427.37,1.773163,true
+ESP,Spain,Barcelona,New York,GIBRALTAR,Strait of Gibraltar,true,6920.46,1.773163,true
+FLK,Falkland Islands,Fox Bay,Miami,PANAMA,Panama Canal,true,10910.99,17.632203,true
+GEO,Georgia,Batumi,New York,GIBRALTAR,Strait of Gibraltar,true,10326.14,1.773163,true
+GEO,Georgia,Batumi,New York,TURKISH_STRAITS,Turkish Straits,true,10326.14,0.000000,true
+GRC,Greece,Gythion,New York,GIBRALTAR,Strait of Gibraltar,true,8473.23,1.773163,true
+HRV,Croatia,Dubrovnik,New York,GIBRALTAR,Strait of Gibraltar,true,8554.61,1.773163,true
+IND,India,Bhavnagar,New York,SUEZ,Suez Canal,true,15362.56,30.276474,true
+IND,India,Bhavnagar,New York,GIBRALTAR,Strait of Gibraltar,true,15362.56,1.773163,true
+IND,India,Bhavnagar,New York,BAB_EL_MANDEB,Bab el-Mandeb,true,15362.56,46.939974,true
+IRN,Iran,Bandar Abbas,New York,SUEZ,Suez Canal,true,14847.75,30.276474,true
+IRN,Iran,Bandar Abbas,New York,GIBRALTAR,Strait of Gibraltar,true,14847.75,1.773163,true
+IRN,Iran,Bandar Abbas,New York,BAB_EL_MANDEB,Bab el-Mandeb,true,14847.75,46.939974,true
+IRN,Iran,Bandar Abbas,New York,HORMUZ,Strait of Hormuz,true,14847.75,128.595768,true
+ISR,Israel,Haifa,New York,GIBRALTAR,Strait of Gibraltar,true,9646.75,1.773163,true
+ITA,Italy,Civitavecchia,New York,GIBRALTAR,Strait of Gibraltar,true,7577.15,1.773163,true
+JOR,Jordan,Elat,New York,SUEZ,Suez Canal,true,10307.94,30.276474,true
+JOR,Jordan,Elat,New York,GIBRALTAR,Strait of Gibraltar,true,10307.94,1.773163,true
+KEN,Kenya,Mombasa,New York,SUEZ,Suez Canal,true,15235.76,30.276474,true
+KEN,Kenya,Mombasa,New York,GIBRALTAR,Strait of Gibraltar,true,15235.76,1.773163,true
+KEN,Kenya,Mombasa,New York,BAB_EL_MANDEB,Bab el-Mandeb,true,15235.76,46.939974,true
+KWT,Kuwait,Al Kuwayt,New York,SUEZ,Suez Canal,true,15768.53,30.276474,true
+KWT,Kuwait,Al Kuwayt,New York,GIBRALTAR,Strait of Gibraltar,true,15768.53,1.773163,true
+KWT,Kuwait,Al Kuwayt,New York,BAB_EL_MANDEB,Bab el-Mandeb,true,15768.53,46.939974,true
+KWT,Kuwait,Al Kuwayt,New York,HORMUZ,Strait of Hormuz,true,15768.53,128.595768,true
+LBN,Lebanon,Beirut,New York,GIBRALTAR,Strait of Gibraltar,true,9667.02,1.773163,true
+LKA,Sri Lanka,Colombo,Honolulu,MALACCA,Strait of Malacca,true,14051.42,191.740267,true
+MDG,Madagascar,Antalaha,New York,SUEZ,Suez Canal,true,16034.95,30.276474,true
+MDG,Madagascar,Antalaha,New York,GIBRALTAR,Strait of Gibraltar,true,16034.95,1.773163,true
+MDG,Madagascar,Antalaha,New York,BAB_EL_MANDEB,Bab el-Mandeb,true,16034.95,46.939974,true
+MMR,Myanmar,Yangon,Honolulu,MALACCA,Strait of Malacca,true,13145.76,191.740267,true
+MOZ,Mozambique,Maputo,Miami,CAPE_GOOD_HOPE,Cape of Good Hope,true,14537.41,0.000000,true
+MYS,Malaysia,Singapore,Honolulu,MALACCA,Strait of Malacca,true,11088.02,191.740267,true
+NIC,Nicaragua,Corinto,Miami,PANAMA,Panama Canal,true,3780.49,17.632203,true
+OMN,Oman,Muscat,New York,SUEZ,Suez Canal,true,14454.72,30.276474,true
+OMN,Oman,Muscat,New York,GIBRALTAR,Strait of Gibraltar,true,14454.72,1.773163,true
+OMN,Oman,Muscat,New York,BAB_EL_MANDEB,Bab el-Mandeb,true,14454.72,46.939974,true
+PAK,Pakistan,Karachi,New York,SUEZ,Suez Canal,true,14835.08,30.276474,true
+PAK,Pakistan,Karachi,New York,GIBRALTAR,Strait of Gibraltar,true,14835.08,1.773163,true
+PAK,Pakistan,Karachi,New York,BAB_EL_MANDEB,Bab el-Mandeb,true,14835.08,46.939974,true
+PAN,Panama,La Palma,Miami,PANAMA,Panama Canal,true,2774.14,17.632203,true
+PER,Peru,Talara,Miami,PANAMA,Panama Canal,true,4135.28,17.632203,true
+QAT,Qatar,Doha,New York,SUEZ,Suez Canal,true,15302.53,30.276474,true
+QAT,Qatar,Doha,New York,GIBRALTAR,Strait of Gibraltar,true,15302.53,1.773163,true
+QAT,Qatar,Doha,New York,BAB_EL_MANDEB,Bab el-Mandeb,true,15302.53,46.939974,true
+QAT,Qatar,Doha,New York,HORMUZ,Strait of Hormuz,true,15302.53,128.595768,true
+ROU,Romania,Tulcea,New York,GIBRALTAR,Strait of Gibraltar,true,9726.43,1.773163,true
+ROU,Romania,Tulcea,New York,TURKISH_STRAITS,Turkish Straits,true,9726.43,0.000000,true
+SAU,Saudi Arabia,Jeddah,New York,SUEZ,Suez Canal,true,10812.59,30.276474,true
+SAU,Saudi Arabia,Jeddah,New York,GIBRALTAR,Strait of Gibraltar,true,10812.59,1.773163,true
+SOL,Somaliland,Berbera,New York,SUEZ,Suez Canal,true,12235.74,30.276474,true
+SOL,Somaliland,Berbera,New York,GIBRALTAR,Strait of Gibraltar,true,12235.74,1.773163,true
+SOL,Somaliland,Berbera,New York,BAB_EL_MANDEB,Bab el-Mandeb,true,12235.74,46.939974,true
+SOM,Somalia,Mogadishu,New York,SUEZ,Suez Canal,true,14320.85,30.276474,true
+SOM,Somalia,Mogadishu,New York,GIBRALTAR,Strait of Gibraltar,true,14320.85,1.773163,true
+SOM,Somalia,Mogadishu,New York,BAB_EL_MANDEB,Bab el-Mandeb,true,14320.85,46.939974,true
+TUR,Turkey,Canakkale,New York,GIBRALTAR,Strait of Gibraltar,true,9065.23,1.773163,true
+TUR,Turkey,Canakkale,New York,TURKISH_STRAITS,Turkish Straits,true,9065.23,0.000000,true
+TWN,Taiwan,Taipei,Honolulu,TAIWAN_STRAIT,Taiwan Strait,true,8310.81,23.266554,true
+TZA,United Republic of Tanzania,Dar es Salaam,New York,SUEZ,Suez Canal,true,15513.07,30.276474,true
+TZA,United Republic of Tanzania,Dar es Salaam,New York,GIBRALTAR,Strait of Gibraltar,true,15513.07,1.773163,true
+TZA,United Republic of Tanzania,Dar es Salaam,New York,BAB_EL_MANDEB,Bab el-Mandeb,true,15513.07,46.939974,true
+UKR,Ukraine,Kherson,New York,GIBRALTAR,Strait of Gibraltar,true,10001.12,1.773163,true
+UKR,Ukraine,Kherson,New York,TURKISH_STRAITS,Turkish Straits,true,10001.12,0.000000,true
+YEM,Yemen,Aden,New York,SUEZ,Suez Canal,true,12065.87,30.276474,true
+YEM,Yemen,Aden,New York,GIBRALTAR,Strait of Gibraltar,true,12065.87,1.773163,true
+YEM,Yemen,Aden,New York,BAB_EL_MANDEB,Bab el-Mandeb,true,12065.87,46.939974,true
+ZAF,South Africa,Cape Town,Miami,CAPE_GOOD_HOPE,Cape of Good Hope,true,12614.46,0.000000,true

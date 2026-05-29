@@ -10,6 +10,7 @@ from src.risk_scoring import (
     bootstrap_default_risk_inputs,
     compute_chokepoint_risk_scores,
     compute_country_risk_scores,
+    compute_country_risk_scores_v3_with_acled,
     export_risk_validation_report,
 )
 
@@ -31,6 +32,7 @@ def run_pipeline() -> None:
     risk_raw_dir = raw_dir / "risk"
     chokepoint_risk_scores_path = output_dir / "chokepoint_risk_scores.csv"
     country_risk_scores_path = output_dir / "country_risk_scores.csv"
+    country_risk_scores_v3_path = output_dir / "country_risk_scores_v3_acled.csv"
     risk_validation_path = output_dir / "risk_validation_report.csv"
 
     results_rows, _ = compute_shortest_routes_to_usa(
@@ -60,12 +62,23 @@ def run_pipeline() -> None:
         incidents_path=incidents_path,
         output_path=chokepoint_risk_scores_path,
     )
-    compute_country_risk_scores(
+    _, country_rows = compute_country_risk_scores(
         strategic_points_crossed_path=strategic_points_path,
         chokepoint_risk_scores_path=chokepoint_risk_scores_path,
         enriched_crossed_output_path=strategic_points_path,
         country_output_path=country_risk_scores_path,
     )
+    try:
+        compute_country_risk_scores_v3_with_acled(
+            country_rows=country_rows,
+            output_path=country_risk_scores_v3_path,
+            acled_weight=0.35,
+            start_year=2015,
+            end_year=2023,
+        )
+        print(f"Output ACLED v3 country risk scores CSV: {country_risk_scores_v3_path}")
+    except Exception as exc:
+        print(f"Skipped ACLED v3 country risk scoring: {exc}")
     export_risk_validation_report(
         chokepoint_risk_scores_path=chokepoint_risk_scores_path,
         country_risk_scores_path=country_risk_scores_path,

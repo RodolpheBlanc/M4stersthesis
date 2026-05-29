@@ -1,9 +1,12 @@
 from __future__ import annotations
 
+import os
 from pathlib import Path
 import csv
+import math
 from collections import defaultdict
 from statistics import mean
+import requests
 
 
 def _write_csv(path: Path, fieldnames: list[str], rows: list[dict[str, str]]) -> None:
@@ -12,6 +15,20 @@ def _write_csv(path: Path, fieldnames: list[str], rows: list[dict[str, str]]) ->
         writer = csv.DictWriter(handle, fieldnames=fieldnames)
         writer.writeheader()
         writer.writerows(rows)
+
+
+def _load_dotenv(dotenv_path: Path) -> None:
+    if not dotenv_path.exists():
+        return
+    for raw in dotenv_path.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        key = key.strip()
+        value = value.strip().strip('"').strip("'")
+        if key and key not in os.environ:
+            os.environ[key] = value
 
 
 def bootstrap_default_risk_inputs(risk_raw_dir: Path) -> tuple[Path, Path]:
@@ -262,6 +279,180 @@ def compute_country_risk_scores(
         rows=country_rows,
     )
     return enriched_rows, country_rows
+
+
+def _acled_event_weight(event_type: str) -> float:
+    normalized = str(event_type or "").strip().lower()
+    if normalized == "battles":
+        return 3.0
+    if normalized in {"violence against civilians", "explosions/remote violence"}:
+        return 2.5
+    if normalized == "riots":
+        return 1.5
+    if normalized in {"protests", "strategic developments"}:
+        return 1.0
+    return 1.0
+
+
+def _parse_acled_payload(payload: object) -> list[dict[str, object]]:
+    if isinstance(payload, dict):
+        for key in ("data", "results", "result"):
+            value = payload.get(key)
+            if isinstance(value, list):
+                return [item for item in value if isinstance(item, dict)]
+        return []
+    if isinstance(payload, list):
+        if len(payload) == 2 and isinstance(payload[1], list):
+            return [item for item in payload[1] if isinstance(item, dict)]
+        return [item for item in payload if isinstance(item, dict)]
+    return []
+
+
+def compute_country_risk_scores_v3_with_acled(
+    country_rows: list[dict[str, str]],
+    output_path: Path,
+    acled_weight: float = 0.35,
+    start_year: int = 2015,
+    end_year: int = 2023,
+) -> list[dict[str, str]]:
+    _load_dotenv(Path(__file__).resolve().parents[1] / ".env")
+    email = os.getenv("ACLED_EMAIL", "").strip()
+    password = os.getenv("ACLED_PASSWORD", "").strip()
+    if not email or not password:
+        raise RuntimeError("ACLED credentials missing: set ACLED_EMAIL and ACLED_PASSWORD.")
+
+    if not 0.0 <= acled_weight <= 1.0:
+        raise ValueError("acled_weight must be between 0 and 1.")
+
+    token_resp = requests.post(
+        "https://acleddata.com/oauth/token",
+        data={
+            "username": email,
+            "password": password,
+            "grant_type": "password",
+            "client_id": "acled",
+            "scope": "authenticated",
+        },
+        headers={"Content-Type": "application/x-www-form-urlencoded"},
+        timeout=60,
+    )
+    token_resp.raise_for_status()
+    token = str(token_resp.json().get("access_token", "")).strip()
+    if not token:
+        raise RuntimeError("ACLED OAuth response did not include access_token.")
+
+    acled_raw_by_iso3: dict[str, float] = {}
+    acled_events_count_by_iso3: dict[str, int] = {}
+    acled_status_by_iso3: dict[str, str] = {}
+
+    event_url = "https://acleddata.com/api/acled/read"
+    event_headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
+    event_date_start = f"{start_year}-01-01"
+    event_date_end = f"{end_year}-12-31"
+
+    for row in country_rows:
+        iso3 = str(row.get("iso3", "")).strip()
+        country_name = str(row.get("country_name", "")).strip()
+        if not iso3 or not country_name:
+            continue
+        params = {
+            "_format": "json",
+            "terms": "accept",
+            "country": country_name,
+            "event_date": f"{event_date_start}|{event_date_end}",
+            "event_date_where": "BETWEEN",
+            "fields": "event_date|event_type|fatalities|country",
+            "limit": 0,
+        }
+        try:
+            response = requests.get(event_url, params=params, headers=event_headers, timeout=60)
+            response.raise_for_status()
+            events = _parse_acled_payload(response.json())
+        except Exception:
+            acled_raw_by_iso3[iso3] = 0.0
+            acled_events_count_by_iso3[iso3] = 0
+            acled_status_by_iso3[iso3] = "api_error"
+            continue
+
+        total_score = 0.0
+        for event in events:
+            weight = _acled_event_weight(str(event.get("event_type", "")))
+            try:
+                fatalities = float(event.get("fatalities", 0) or 0.0)
+            except (ValueError, TypeError):
+                fatalities = 0.0
+            fatalities = max(fatalities, 0.0)
+            total_score += weight * (1.0 + math.log1p(fatalities))
+
+        acled_raw_by_iso3[iso3] = total_score
+        acled_events_count_by_iso3[iso3] = len(events)
+        acled_status_by_iso3[iso3] = "ok"
+
+    raw_values = list(acled_raw_by_iso3.values())
+    min_raw = min(raw_values) if raw_values else 0.0
+    max_raw = max(raw_values) if raw_values else 0.0
+
+    v3_rows: list[dict[str, str]] = []
+    for row in country_rows:
+        iso3 = str(row.get("iso3", "")).strip()
+        baseline_raw = float(row.get("country_risk_score_raw", "0") or 0.0)
+        baseline_norm = float(row.get("country_risk_score_normalized_0_100", "0") or 0.0)
+        acled_raw = acled_raw_by_iso3.get(iso3, 0.0)
+        if max_raw > min_raw:
+            acled_norm = (acled_raw - min_raw) / (max_raw - min_raw) * 100.0
+        else:
+            acled_norm = 0.0
+        combined_norm = (1.0 - acled_weight) * baseline_norm + acled_weight * acled_norm
+
+        updated = dict(row)
+        updated["country_risk_score_raw_baseline"] = f"{baseline_raw:.6f}"
+        updated["country_risk_score_normalized_0_100_baseline"] = f"{baseline_norm:.6f}"
+        updated["acled_event_score_raw_2015_2023"] = f"{acled_raw:.6f}"
+        updated["acled_risk_score_normalized_0_100"] = f"{acled_norm:.6f}"
+        updated["acled_events_count_2015_2023"] = str(acled_events_count_by_iso3.get(iso3, 0))
+        updated["acled_status"] = acled_status_by_iso3.get(iso3, "missing")
+        updated["country_risk_score_raw"] = f"{combined_norm:.6f}"
+        updated["country_risk_score_normalized_0_100"] = f"{combined_norm:.6f}"
+        updated["risk_score_version"] = f"v3_acled_blend_w{acled_weight:.2f}"
+        v3_rows.append(updated)
+
+    _write_csv(
+        path=output_path,
+        fieldnames=[
+            "iso3",
+            "country_name",
+            "origin_port_name",
+            "us_port_name",
+            "crossed_chokepoints_count",
+            "scored_chokepoints_count",
+            "crossed_chokepoints",
+            "country_risk_score_raw",
+            "country_risk_score_normalized_0_100",
+            "country_risk_score_raw_baseline",
+            "country_risk_score_normalized_0_100_baseline",
+            "acled_event_score_raw_2015_2023",
+            "acled_risk_score_normalized_0_100",
+            "acled_events_count_2015_2023",
+            "acled_status",
+            "risk_score_version",
+        ],
+        rows=v3_rows,
+    )
+
+    coverage_path = output_path.with_name(f"{output_path.stem}_acled_coverage.csv")
+    failed = [row["iso3"] for row in v3_rows if row.get("acled_status") != "ok"]
+    _write_csv(
+        path=coverage_path,
+        fieldnames=["check", "value"],
+        rows=[
+            {"check": "acled_weight", "value": f"{acled_weight:.6f}"},
+            {"check": "countries_total", "value": str(len(v3_rows))},
+            {"check": "countries_acled_ok", "value": str(len(v3_rows) - len(failed))},
+            {"check": "countries_acled_failed", "value": str(len(failed))},
+            {"check": "countries_acled_failed_iso3", "value": ";".join(sorted(failed))},
+        ],
+    )
+    return v3_rows
 
 
 def export_risk_validation_report(

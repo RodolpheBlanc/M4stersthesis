@@ -1,2 +1,6 @@
 requests>=2.32
 searoute>=1.4
+pandas
+matplotlib
+numpy
+openpyxl

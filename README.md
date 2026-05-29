@@ -35,6 +35,7 @@ python3 main.py
 - `data/output/strategic_points_summary.csv`
 - `data/output/chokepoint_risk_scores.csv`
 - `data/output/country_risk_scores.csv`
+- `data/output/country_risk_scores_v3_acled.csv` (optional, generated when `ACLED_EMAIL` and `ACLED_PASSWORD` are set)
 - `data/output/risk_validation_report.csv`
 
 ## Input files
@@ -64,6 +65,9 @@ Generated automatically in `data/input/`:
 - **Formula implemented**:
   - `risk_index = traffic_share_percent * avg_annual_disruptions`
   - country score = sum of crossed chokepoint `risk_index` values.
+- **V3 extension (optional ACLED blend)**:
+  - Baseline country score (0-100) blended with ACLED conflict pressure (2015-2023, 0-100).
+  - `country_risk_v3 = (1 - w) * baseline + w * acled`, default `w=0.35`.
 
 ### 3) Canonical risk input files
 
